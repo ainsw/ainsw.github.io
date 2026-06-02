@@ -1,0 +1,212 @@
+/* 기본 스타일 초기화 및 폰트 설정 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+}
+
+/* 헤더 스타일 */
+header {
+    background-color: #0f172a; /* 신뢰감을 주는 다크 네이비 */
+    color: #ffffff;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo-area h1 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.dept-name {
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+.student-info {
+    background-color: #1e293b;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    border: 1px solid #334155;
+}
+
+.student-id {
+    color: #38bdf8; /* 포인트 하늘색 */
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.student-name {
+    font-weight: bold;
+}
+
+/* 히어로 배너 스타일 */
+.hero-banner {
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+    color: #ffffff;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.banner-content max-width {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.banner-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.banner-content p {
+    color: #cbd5e1;
+    font-size: 1rem;
+}
+
+/* 콘텐츠 컨테이너 */
+.content-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.menu-section, .info-section {
+    margin-bottom: 50px;
+}
+
+.section-title h3 {
+    font-size: 1.3rem;
+    color: #0f172a;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    border-left: 4px solid #1e3a8a; /* 좌측 세로선 포인트 */
+}
+
+/* 그리드 카드 레이아웃 */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.card h4 {
+    font-size: 1.1rem;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+/* 데이터 테이블 스타일 */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.info-table th, .info-table td {
+    padding: 14px 16px;
+    text-align: left;
+}
+
+.info-table th {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    font-weight: 600;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.info-table td {
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.95rem;
+}
+
+.info-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* 푸터 스타일 */
+footer {
+    background-color: #0f172a;
+    color: #64748b;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: 60px;
+    border-top: 1px solid #1e293b;
+}
+
+footer p:first-child {
+    color: #94a3b8;
+    margin-bottom: 6px;
+}
+
+/* 모바일 모바일 반응형 대응 (화면이 작아질 때 스타일) */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    
+    .student-info {
+        width: 100%;
+        text-align: center;
+    }
+
+    .banner-content h2 {
+        font-size: 1.4rem;
+    }
+    
+    .info-table {
+        display: block;
+        overflow-x: auto; /* 테이블 가로 스크롤 활성화 */
+    }
+}
