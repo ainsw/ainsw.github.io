@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Mobile Web - 스마트폰 전용 문서</title>
+    <style>
+      /* 기본 스타일 및 모바일 최적화 */
+      body {
+        margin: 0;
+        font-family: "Malgun Gothic", sans-serif;
+        background-color: #f4f4f9;
+        color: #333;
+        line-height: 1.6;
+      }
+      header {
+        background: #2c3e50;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+      nav {
+        display: flex;
+        justify-content: space-around;
+        background: #34495e;
+        padding: 10px 0;
+        font-size: 0.9em;
+      }
+      nav a {
+        color: #ecf0f1;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      section {
+        padding: 40px 20px;
+        border-bottom: 1px solid #ddd;
+      }
+      .section-title {
+        font-size: 1.5em;
+        border-left: 5px solid #3498db;
+        padding-left: 10px;
+        margin-bottom: 20px;
+        color: #2c3e50;
+      }
+
+      /* 섹션별 스타일 */
+      #intro {
+        background: #fff;
+        text-align: center;
+      }
+      #web-tech ul {
+        list-style: none;
+        padding: 0;
+      }
+      #web-tech li {
+        background: white;
+        margin-bottom: 10px;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+      .gallery img {
+        width: 100%;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+      }
+
+      .ai-contents .card {
+        background: #edf2f7;
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+      }
+
+      .sns-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+      }
+      .sns-links a {
+        padding: 10px 20px;
+        background: #3498db;
+        color: white;
+        border-radius: 20px;
+        text-decoration: none;
+        font-size: 0.9em;
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        font-size: 0.8em;
+        color: #888;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Smart Web Portal</h1>
+    </header>
+    <nav>
+      <a href="#intro">소개</a>
+      <a href="#web-tech">웹기술</a>
+      <a href="#gallery">갤러리</a>
+      <a href="#ai">AI/개발</a>
+      <a href="#sns">SNS</a>
+    </nav>
+
+    <section id="intro">
+      <h2 class="section-title">홈페이지 소개</h2>
+      <p>
+        본 페이지는 스마트폰 환경에 최적화된 모바일 전용 웹 문서입니다. 첨부된
+        다양한 HTML 실습 예제와 AI 콘텐츠를 한눈에 확인할 수 있습니다.
+      </p>
+    </section>
+
+    <section id="web-tech">
+      <h2 class="section-title">웹 프로그래밍 기술</h2>
+      <ul>
+        <li>
+          <a href="html/tagHtml.html"><strong>HTML5:</strong></a>
+          <a href="Sheading.html">헤딩 태그</a>,
+          <a href="table.html">테이블 구성</a>,
+          <a href="textHtml.html">문자 표현</a> 등을 학습합니다.
+        </li>
+        <li>
+          <strong>CSS3:</strong> 문서의 디자인과 레이아웃을 설정하며, 특수
+          문자표현 등을 지원합니다.
+        </li>
+        <li>
+          <strong>JavaScript:</strong> 웹 페이지의 동적 기능을 제어하며,
+          하이퍼링크를 통한 인터랙션을 구현합니다.
+        </li>
+      </ul>
+    </section>
+
+    <section id="gallery">
+      <h2 class="section-title">사진 갤러리</h2>
+      <div class="gallery">
+        <img src="img/logo.png" alt="갤러리 이미지 1" />
+        <img src="로고활용.png" alt="갤러리 이미지 2" />
+        <p
+          style="
+            grid-column: span 2;
+            font-size: 0.8em;
+            color: #666;
+            text-align: center;
+          "
+        >
+          이미지 태그를 활용한 사진 출력 예시
+        </p>
+      </div>
+    </section>
+
+    <section id="ai">
+      <h2 class="section-title">AI & 프로그래밍 콘텐츠</h2>
+      <div class="ai-contents">
+        <div class="card">
+          <h3>🤖 AI 콘텐츠</h3>
+          <p>
+            인공지능의 정의, 학습, 추론 등 핵심 기능에 대한 정보를 제공합니다.
+          </p>
+        </div>
+        <div class="card">
+          <h3>💻 프로그래밍</h3>
+          <p>구조화된 코딩 방법과 HTML5/CSS3의 핵심 태그 활용법을 다룹니다.</p>
+        </div>
+        <div class="card">
+          <h3>📱 AI 앱</h3>
+          <p>
+            협의의 AI부터 초지능 AI까지, 다양한 AI 서비스와 앱 기술을
+            소개합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sns">
+      <h2 class="section-title">SNS 및 외부 연결</h2>
+      <div class="sns-links">
+        <a href="https://aiyit.github.io" target="_blank">AI 포털</a>
+        <a href="mailto:gbpark@yit.ac.kr">개발자 메일</a>
+        <a href="#">인스타그램</a>
+        <a href="#">유튜브</a>
+        <a href="#">GitHub</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Mobile Web Project. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
